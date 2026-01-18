@@ -1,0 +1,16 @@
+{
+  "name": "@instago/kv",
+  "version": "1.0.1",
+  "description": "Module kv",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "kv"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}
